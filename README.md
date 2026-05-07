@@ -1,5 +1,23 @@
 # 💫 About Me:
-I am final-year CE student of B.E/B.Tech. i have interest in full stack developmenr<br>like MERN stack , laravel and html,css,jscript and also knowledge of Git VCS.<br>Currently I am doing an Online internship of my final-year based<br>of MERN Domain so i increase my skills in mern stack.<br>I also did React.js internship that was remote and 15 days , i learned<br>the frontend components,hooks,RestAPI,axios etc.
+My name is Dhairya oza👋...
+
+💥Final-Year BE Student at Gujarat Technological University🎓
+
+I recently completed a MERN Stack Internship at UptoSkills, where I developed an AI-powered Learning Management System (LMS) with features like authentication, analytics, and dynamic content generation.
+
+Before that, I completed a React.js internship at CreArt Solutions Pvt. Ltd., where I built responsive web applications and strengthened my frontend development skills.
+
+I also completed a Web Development Internship at Cognifyz Technologies, working with HTML, CSS, and JavaScript, and gained a strong foundation in DOM manipulation and responsive design.
+
+I enjoy building scalable web applications and continuously improving my skills in modern technologies.
+
+Skills:-
+Frontend: React.js, HTML, CSS, Bootstrap  
+Backend: Node.js, Express.js, Laravel  
+Databases: MongoDB, MySQL ,PostgreSQL
+Version Control: Git, GitHub  
+
+Core Skills: REST APIs, Authentication, CRUD Operations
 
 
 ## 🌐 Socials:
