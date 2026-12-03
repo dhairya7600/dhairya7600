@@ -2,12 +2,7 @@
 
 # Hey there, I'm Dhairya Oza 👋
 
-### Full-Stack MERN Developer | Computer Engineering @ GTU | AI & SaaS Builder
-
-[[https://visitcount.itsvg.in/api?id=dhairya7600&icon=5&color=12]](https://visitcount.itsvg.in)
-[[https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white]](https://instagram.com/simply_dhairyaoza)
-[[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://linkedin.com/in/your-linkedin-username)
-[[https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white]](https://your-portfolio-url.com)
+### Full-Stack MERN Developer | B.E. Computer Engineering Graduate (GTU) | Freelance Builder
 
 </div>
 
@@ -15,12 +10,12 @@
 
 ## 💫 About Me
 
-- 🎓 Final-year **B.E. Computer Engineering** student at **Gujarat Technological University (SSIT, Gandhinagar)**
+- 🎓 **B.E. Computer Engineering Graduate (2026)** from **Gujarat Technological University (SSIT, Gandhinagar)**
 - 💼 **Freelance Full-Stack Developer** building scalable, security-hardened MERN applications
-- 🚀 **MERN Stack Intern @ UptoSkills** — Built an AI-powered **LMS (AI-Tutor)** with automated lesson video generation, analytics, and OAuth
+- 🚀 **MERN Stack Intern @ UptoSkills** — Built **AI-Tutor LMS** with automated lesson video generation, analytics, and OAuth
 - 💻 **React.js Intern @ CreArt Solutions Pvt. Ltd.** & **Web Dev Intern @ Cognifyz Technologies** — Built responsive React/REST UIs and PHP/MySQL features
 - 🏆 **1st Rank** in College-Level **CTF Event** & **3rd Rank** in **Coder Club Competition**
-- ⚡ Passionate about clean architecture, real-time state sync, API security, and performance optimization
+- ⚡ Focused on clean architecture, real-time state sync, API security, and performance optimization
 
 ---
 
@@ -36,6 +31,12 @@
 > AI-powered Learning Management System (`React.js`, `Node.js`, `Express.js`, `MongoDB`, `Tailwind CSS`, `Python`, `FastAPI`, `Gemini API`, `TTS`, `FFmpeg`)
 - Built course management, purchasing, progress analytics, community discussion boards, and task scheduling.
 - Integrated **Gemini API + Text-to-Speech (TTS) + FFmpeg** via Python/FastAPI to generate automated AI lesson videos, secured with **JWT & Google OAuth**.
+
+---
+
+## 🌐 Socials
+
+[[https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white]](https://instagram.com/simply_dhairyaoza)
 
 ---
 
@@ -88,23 +89,15 @@
 
 ## 📊 GitHub Stats
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dhairya7600&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="170" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhairya7600&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="170" alt="Top Languages" />
-</div>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=dhairya7600&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="170" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=dhairya7600&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="170" alt="Top Languages" />
+</p>
 
-<div align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=dhairya7600&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=dhairya7600&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6" alt="GitHub Trophies" />
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=dhairya7600&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
-</div>
+[[https://visitcount.itsvg.in/api?id=dhairya7600&icon=0&color=0]](https://visitcount.itsvg.in)
